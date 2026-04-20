@@ -1,0 +1,9 @@
+fern-symlink-config	fern-symlink.txt	/*fern-symlink-config*
+fern-symlink-contents	fern-symlink.txt	/*fern-symlink-contents*
+fern-symlink-highlights	fern-symlink.txt	/*fern-symlink-highlights*
+fern-symlink-introduction	fern-symlink.txt	/*fern-symlink-introduction*
+fern-symlink.txt	fern-symlink.txt	/*fern-symlink.txt*
+g:fern_symlink#arrow	fern-symlink.txt	/*g:fern_symlink#arrow*
+g:fern_symlink#show_target	fern-symlink.txt	/*g:fern_symlink#show_target*
+g:fern_symlink#target_modifier	fern-symlink.txt	/*g:fern_symlink#target_modifier*
+g:fern_symlink_disable_startup	fern-symlink.txt	/*g:fern_symlink_disable_startup*

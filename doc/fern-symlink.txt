@@ -1,0 +1,59 @@
+*fern-symlink.txt*  Symbolic link decoration for vim-fern
+
+==============================================================================
+CONTENTS                                              *fern-symlink-contents*
+
+  Introduction ........................... |fern-symlink-introduction|
+  Configuration .......................... |fern-symlink-config|
+  Highlight groups ....................... |fern-symlink-highlights|
+
+==============================================================================
+INTRODUCTION                                      *fern-symlink-introduction*
+
+fern-symlink decorates symbolic-link entries in vim-fern by appending
+" -> <resolved-target>" after the file name, and highlights both the arrow
+and the target with dedicated groups so they stand out from ordinary files.
+
+Requires: lambdalisue/vim-fern.
+
+==============================================================================
+CONFIGURATION                                           *fern-symlink-config*
+
+                                              *g:fern_symlink_disable_startup*
+Set this to 1 in your vimrc BEFORE the plugin loads to prevent automatic
+initialization on |VimEnter|. You can then call |fern_symlink#init()| yourself.
+>
+    let g:fern_symlink_disable_startup = 1
+<
+
+                                                  *g:fern_symlink#show_target*
+Whether to append " -> <target>" to symlink labels. Default: 1.
+>
+    let g:fern_symlink#show_target = 0  " disable text decoration
+<
+
+                                                        *g:fern_symlink#arrow*
+The arrow string inserted between the name and the target. Default: ' -> '.
+>
+    let g:fern_symlink#arrow = ' ➜ '
+<
+
+                                              *g:fern_symlink#target_modifier*
+A |fnamemodify()| modifier applied to the resolved target path. Default: ':~'
+(substitutes $HOME with ~).
+>
+    let g:fern_symlink#target_modifier = ':.'   " relative to cwd
+<
+
+==============================================================================
+HIGHLIGHT GROUPS                                    *fern-symlink-highlights*
+
+  FernSymlinkArrow    The arrow glyph.  Default: linked to |Comment|.
+  FernSymlinkTarget   The target path.  Default: linked to |Comment|.
+
+Override in your vimrc:
+>
+    highlight FernSymlinkTarget ctermfg=51 guifg=#00d7ff cterm=italic gui=italic
+<
+
+ vim:tw=78:ts=8:ft=help:norl:
